@@ -1,0 +1,15 @@
+# DS4EB — môi trường Python 3.12 (khuyến nghị venv: ~/.venvs/ds4eb, ngoài thư mục đồng bộ đám mây)
+numpy==2.3.5
+pandas==3.0.6
+scikit-learn==1.9.1
+xgboost             # Gradient Boosting (du phong: HistGradientBoosting trong scikit-learn)
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+openpyxl
+xlrd                # đọc file .xls (Default of Credit Card Clients)
+requests
+# Jupyter / kiểm thử notebook
+ipykernel
+nbformat
+nbclient
